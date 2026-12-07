@@ -1,3 +1,5 @@
-# PROJETO-RS-conpany-
-atividade prática u4 A_D_S
-https://github.com/crinoxdograle277-cmd/PROJETO-RS-conpany-.git
+# RS conpany 
+git status
+git add .
+git commit -m "altera novo.py e adiciona nova funcionalidade.py"
+git push
